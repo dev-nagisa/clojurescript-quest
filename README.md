@@ -2,6 +2,8 @@
 
 An interactive ClojureScript course that runs entirely in the browser. One static page, no backend, no framework runtime.
 
+**[Live demo →](https://dev-nagisa.github.io/clojurescript-quest/)**
+
 The page is itself written in ClojureScript — the last lesson links to a source viewer that reads the very file it was compiled from, so you can match every concept in the course against real code.
 
 ## What's inside
