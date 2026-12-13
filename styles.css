@@ -515,7 +515,9 @@ button {
   height: 10px;
   border-radius: 50%;
   background: var(--brand);
+  /* 另外两颗窗口点用阴影画，不占布局宽度，靠 margin 给后面的标签让位 */
   box-shadow: 18px 0 0 var(--accent), 36px 0 0 var(--good);
+  margin-right: 26px;
 }
 
 .code-block {
