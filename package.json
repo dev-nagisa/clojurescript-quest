@@ -1,0 +1,16 @@
+{
+  "name": "clojurescript-quest",
+  "private": true,
+  "version": "1.0.0",
+  "description": "An interactive ClojureScript course that runs entirely in the browser",
+  "license": "MIT",
+  "scripts": {
+    "dev": "shadow-cljs watch app",
+    "build": "shadow-cljs release app && node scripts/copy-source.js",
+    "serve": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.8",
+    "shadow-cljs": "^3.4.12"
+  }
+}
