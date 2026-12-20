@@ -74,4 +74,4 @@ scripts/copy-source.js              copies source into dist for the viewer
 
 ## License
 
-MIT
+MITNC-1.0. See [LICENSE](LICENSE).

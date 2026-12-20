@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "An interactive ClojureScript course that runs entirely in the browser",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "shadow-cljs watch app",
     "build": "shadow-cljs release app && node scripts/copy-source.js",
